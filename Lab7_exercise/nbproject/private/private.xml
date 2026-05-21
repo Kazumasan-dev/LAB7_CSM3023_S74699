@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/myProgramfiles/csm3023_S74699/Lab7/Lab7_exercise/src/java/com/lab/bean/StudentBean.java</file>
+            <file>file:/C:/myProgramfiles/csm3023_S74699/Lab7/Lab7_exercise/src/java/com/lab/controller/SubjectServlet.java</file>
+            <file>file:/C:/myProgramfiles/csm3023_S74699/Lab7/Lab7_exercise/web/subject/updateSubject.jsp</file>
+            <file>file:/C:/myProgramfiles/csm3023_S74699/Lab7/Lab7_exercise/web/subject/viewSubjects.jsp</file>
+            <file>file:/C:/myProgramfiles/csm3023_S74699/Lab7/Lab7_exercise/src/java/com/lab/dao/StudentDAO.java</file>
+            <file>file:/C:/myProgramfiles/csm3023_S74699/Lab7/Lab7_exercise/web/login.html</file>
+            <file>file:/C:/myProgramfiles/csm3023_S74699/Lab7/Lab7_exercise/web/index.html</file>
+            <file>file:/C:/myProgramfiles/csm3023_S74699/Lab7/Lab7_exercise/src/java/com/lab/controller/UserServlet.java</file>
+            <file>file:/C:/myProgramfiles/csm3023_S74699/Lab7/Lab7_exercise/web/dashboard.jsp</file>
+            <file>file:/C:/myProgramfiles/csm3023_S74699/Lab7/Lab7_exercise/web/subject/registerSubject.jsp</file>
+            <file>file:/C:/myProgramfiles/csm3023_S74699/Lab7/Lab7_exercise/src/java/com/lab/bean/SubjectBean.java</file>
+            <file>file:/C:/myProgramfiles/csm3023_S74699/Lab7/Lab7_exercise/src/java/com/lab/dao/SubjectDAO.java</file>
+        </group>
+    </open-files>
+</project-private>
